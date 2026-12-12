@@ -45,7 +45,7 @@ index 1a8c54318398..a5682271674f 100644
  Cflags: -I${includedir}
  Libs: -L${libdir} -lrime
 +Requires.private: gflags, marisa, opencc, yaml-cpp
-+Libs.private: @RIME_CXX_LINK@ -lboost_filesystem -lboost_locale -lboost_thread -lboost_chrono -lboost_atomic -lboost_container -lboost_date_time -lboost_charconv -ldarts -lleveldb -llua -lglog
++Libs.private: @RIME_CXX_LINK@ -lboost_filesystem -lboost_locale -lboost_thread -lboost_chrono -lboost_atomic -lboost_container -lboost_date_time -lboost_charconv -lleveldb -llua -lglog
 -- 
 2.53.0
 
