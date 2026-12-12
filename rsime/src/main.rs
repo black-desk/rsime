@@ -279,6 +279,11 @@ fn install_cmd(packages: &[String]) -> Result<()> {
     let mut child = Command::new("bash")
         .env("rime_dir", &rime_dir)
         .env("plum_dir", &plum_dir)
+        // rime/plum master 已切换到 /plum/ 2.0（下载预编译 rime-cli，会将 no_update=1
+        // 映射为 --no-download 导致首次安装失败；其 Linux 预编译二进制还动态依赖系统
+        // librime1，不兼容 bundled-vcpkg 场景）。显式启用 plum_legacy=1 以继续使用
+        // 纯 bash + git 的 v1 安装脚本。
+        .env("plum_legacy", "1")
         .env("no_update", "1")
         .stdout(unsafe {
             let fd = libc::dup(libc::STDERR_FILENO);
