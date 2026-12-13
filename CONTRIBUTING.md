@@ -79,8 +79,7 @@ scripts/ls-todo.sh       — 列出项目中的 TODO/FIXME 项
 - **前缀**：使用常规前缀，参考 `git log` 中的现有风格： `feat:`, `fix:`,
   `docs:`, `build(vcpkg):`, `feat(nvim):` 等
 - **Signed-off-by**：commit 时加 `-s`，生成 `Signed-off-by` trailer
-- **Assisted-by**：使用 AI 辅助开发时，添加 `Assisted-by: agent:<工具名>`
-  trailer，如 `Assisted-by: agent:claude`
+- **Assisted-by**：使用 AI 辅助开发时，添加 `Assisted-by: LLM` trailer
 
 ## 许可证
 
